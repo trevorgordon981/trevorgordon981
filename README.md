@@ -1,6 +1,6 @@
 # Trevor Gordon
 
-Enterprise Technical Customer Success & Forward-Deployed Engineering leader for developer and infrastructure tooling (previously **Coder**, **Grafana Labs**, and **F5/NGINX**). Based in San Diego, CA. Open to Senior/Staff Technical CSM, TAM, and FDE roles.
+Enterprise Technical Customer Success & advocate for developer and infrastructure tooling (previously **Coder**, **Grafana Labs**, and **F5/NGINX**). Based in San Diego, CA. Open to Senior/Staff Technical CSM, TAM, and FDE roles.
 
 **Contact:** [trevorbgordon@gmail.com](mailto:trevorbgordon@gmail.com) | [LinkedIn](https://www.linkedin.com/in/trevor-gordon-915207115/) | [Substack (Local AI Stack Saga)](https://alooftwaffle.substack.com)
 
